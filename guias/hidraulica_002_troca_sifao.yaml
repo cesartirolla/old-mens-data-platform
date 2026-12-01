@@ -1,0 +1,22 @@
+﻿id_guia: "HID-002"
+titulo: "Troca de Sifao de Pia"
+subtitulo: "Elimine vazamentos e mau cheiro embaixo da pia"
+categoria: "Hidraulica"
+dificuldade: "Facil"
+tempo_estimado_min: 15
+custo_mao_obra_referencia_brl: 100.00
+aviso_mestre: "Coloque um balde embaixo antes de soltar e mantenha a curva em U."
+ferramentas:
+  - "Balde e pano de chao"
+materiais:
+  - sku: "MAT-HID-003"
+    nome: "Sifao universal sanfonado PVC"
+    quantidade: 1
+    unidade: "un"
+passos:
+  - ordem: 1
+    titulo: "Remova o sifao antigo"
+    detalhe: "Coloque o balde, desrosqueie a porca superior e retire a peca antiga."
+  - ordem: 2
+    titulo: "Instale e faca a curva em U"
+    detalhe: "Rosqueie o novo sifao com a mao e deixe a curva em U para manter o fecho hidrico."

@@ -1,0 +1,27 @@
+﻿id_guia: "HID-001"
+titulo: "Troca da Borrachinha (Vedante) de Registro de Pressao"
+subtitulo: "Acabe com aquele pinga-pinga no chuveiro sem quebrar parede"
+categoria: "Hidraulica"
+dificuldade: "Facil"
+tempo_estimado_min: 20
+custo_mao_obra_referencia_brl: 120.00
+aviso_mestre: "Feche o registro geral antes de encostar a chave."
+ferramentas:
+  - "Chave de fenda fina"
+  - "Chave inglesa ou alicate bomba d'agua"
+materiais:
+  - sku: "MAT-HID-001"
+    nome: "Vedante de borracha 1/2 ou 3/4"
+    quantidade: 1
+    unidade: "un"
+  - sku: "MAT-HID-002"
+    nome: "Fita veda-rosca 18mm x 10m"
+    quantidade: 1
+    unidade: "un"
+passos:
+  - ordem: 1
+    titulo: "Feche o registro geral"
+    detalhe: "Feche o registro geral e abra o chuveiro para aliviar a pressao."
+  - ordem: 2
+    titulo: "Retire acabamento e castelo"
+    detalhe: "Remova a canopla, solte o castelo com chave inglesa e troque o vedante."

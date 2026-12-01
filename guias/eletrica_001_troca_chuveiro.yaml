@@ -1,0 +1,27 @@
+﻿id_guia: "ELE-001"
+titulo: "Troca Completa de Chuveiro Eletrico"
+subtitulo: "Instalacao limpa e segura"
+categoria: "Eletrica"
+dificuldade: "Media"
+tempo_estimado_min: 35
+custo_mao_obra_referencia_brl: 150.00
+aviso_mestre: "Desligue o disjuntor no quadro geral e teste antes de mexer."
+ferramentas:
+  - "Chave Philips ou fenda"
+  - "Alicate universal"
+materiais:
+  - sku: "MAT-ELE-001"
+    nome: "Conector eletrico Wago ou ceramico"
+    quantidade: 3
+    unidade: "un"
+  - sku: "MAT-HID-002"
+    nome: "Fita veda-rosca 18mm x 10m"
+    quantidade: 1
+    unidade: "un"
+passos:
+  - ordem: 1
+    titulo: "Desligue o disjuntor"
+    detalhe: "Desligue o disjuntor exclusivo do chuveiro antes de iniciar."
+  - ordem: 2
+    titulo: "Instale e encha de agua antes de ligar"
+    detalhe: "Conecte os fios, abra a agua fria para encher o chuveiro e so entao ligue o disjuntor."
